@@ -1,0 +1,15 @@
+{
+  "framework": null,
+  "installCommand": "",
+  "buildCommand": "mkdir -p public && cp index.html public/index.html && base64 -d theo-1.8.apk.b64 > public/theo-1.8.apk && base64 -d theo-tv-1.0.2.apk.b64 > public/theo-tv-1.0.2.apk",
+  "outputDirectory": "public",
+  "headers": [
+    {
+      "source": "/(.*\\.apk)",
+      "headers": [
+        { "key": "Content-Type", "value": "application/vnd.android.package-archive" },
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    }
+  ]
+}
