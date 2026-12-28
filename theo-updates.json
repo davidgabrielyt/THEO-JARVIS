@@ -1,0 +1,18 @@
+{
+  "apps": {
+    "celular": {
+      "notas": "Atualização automática: a partir de agora o Theo avisa sozinho quando houver versão nova, senhor.",
+      "sha256": "bc5752e5bc7ca71f5f9da89e20132815cf1e40d129a37a7728de0d12a594e803",
+      "url": "https://theo-atualizacoes.vercel.app/theo-1.8.apk",
+      "versionCode": 9,
+      "versionName": "1.8"
+    },
+    "tv": {
+      "notas": "Atualização automática na TV: o Theo avisa na tela quando houver versão nova, senhor.",
+      "sha256": "130ddc40bf83e155c6d9c5e4972ad4fb25350f75288018978b5439258efac4ba",
+      "url": "https://theo-atualizacoes.vercel.app/theo-tv-1.0.2.apk",
+      "versionCode": 3,
+      "versionName": "1.0.2"
+    }
+  }
+}
