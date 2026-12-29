@@ -1,0 +1,9 @@
+#!/bin/sh
+set -e
+mkdir -p public
+cp index.html public/index.html
+curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-1.8.apk.b64 | base64 -d > public/theo-1.8.apk
+curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-tv-1.0.2.apk.b64 | base64 -d > public/theo-tv-1.0.2.apk
+curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-2.0.apk.b64 | base64 -d > public/theo-2.0.apk
+curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-2.1.apk.b64 | base64 -d > public/theo-2.1.apk
+ls -lh public
