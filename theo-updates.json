@@ -1,18 +1,18 @@
 {
   "apps": {
     "celular": {
-      "notas": "Acesso total, senhor: central de permissões, leitura de banco liberada por sua decisão, comando por fone, pesquisa com tela ligada ou apagada, logo e painel novos — e eu interajo e brinco na tela.",
-      "sha256": "8b2f72e03df6c2fa2f975eb9e32f0945cee97f38d0f8dfb0887e60051561bee3",
-      "url": "https://theo-atualizacoes.vercel.app/theo-2.2.apk",
-      "versionCode": 14,
-      "versionName": "2.2"
+      "notas": "Senhor, agora eu sou o Theo em 3D que o senhor aprovou: personagem flutuante, logo, painel e ícone novos, interagindo e brincando na tela. Todo o resto continua igual.",
+      "sha256": "133ea3d3896e8aea84f38800a64c34640f78e19c0e3e1cc5527128876af01dee",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.3.apk",
+      "versionCode": 15,
+      "versionName": "2.3"
     },
     "tv": {
-      "notas": "Personagem oficial do Theo na TV, senhor: logo nova e mascote por estado.",
-      "sha256": "7d6b728b560a9b42885629a222d26d8e60460646e5bc36cf6cb0902212df6e8a",
-      "url": "https://theo-atualizacoes.vercel.app/theo-tv-1.0.3.apk",
-      "versionCode": 4,
-      "versionName": "1.0.3"
+      "notas": "Theo em 3D na TV, senhor: personagem, logo e banner novos.",
+      "sha256": "487f8d6de11fc63f9269db8673f2e30e40270de2ff8cc21e866247428c4e4727",
+      "url": "https://theo-atualizacoes.vercel.app/theo-tv-1.0.4.apk",
+      "versionCode": 5,
+      "versionName": "1.0.4"
     }
   }
 }
