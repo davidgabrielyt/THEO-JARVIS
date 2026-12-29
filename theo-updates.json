@@ -1,11 +1,11 @@
 {
   "apps": {
     "celular": {
-      "notas": "Senhor, agora eu sou o Theo em 3D que o senhor aprovou: personagem flutuante, logo, painel e ícone novos, interagindo e brincando na tela. Todo o resto continua igual.",
-      "sha256": "133ea3d3896e8aea84f38800a64c34640f78e19c0e3e1cc5527128876af01dee",
-      "url": "https://theo-atualizacoes.vercel.app/theo-2.3.apk",
-      "versionCode": 15,
-      "versionName": "2.3"
+      "notas": "Senhor, agora eu apareço na lista de assistente padrão do Android: na central, toque em Escolher o Theo como assistente e o gesto/botão de assistente passa a me chamar.",
+      "sha256": "d014a55d348bb01be63903f43ea8f39f3ad4e16b5a4b6017d0e67a5c4cf18722",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.4.apk",
+      "versionCode": 16,
+      "versionName": "2.4"
     },
     "tv": {
       "notas": "Theo em 3D na TV, senhor: personagem, logo e banner novos.",
