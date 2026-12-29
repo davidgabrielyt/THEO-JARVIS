@@ -1,11 +1,11 @@
 {
   "apps": {
     "celular": {
-      "notas": "Senhor, agora eu apareço na lista de assistente padrão do Android: na central, toque em Escolher o Theo como assistente e o gesto/botão de assistente passa a me chamar.",
-      "sha256": "d014a55d348bb01be63903f43ea8f39f3ad4e16b5a4b6017d0e67a5c4cf18722",
-      "url": "https://theo-atualizacoes.vercel.app/theo-2.4.apk",
-      "versionCode": 16,
-      "versionName": "2.4"
+      "notas": "Senhor, agora eu reconheço sua voz e seu rosto: cadastre na central Acesso total. Comando sensível de outra voz pede confirmação de rosto/PIN. Tudo fica só no seu aparelho.",
+      "sha256": "5f3f40a9cad9a7dc30f9a3037a1999d677552630d6d9504c9a8847334a3881f7",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.5.apk",
+      "versionCode": 17,
+      "versionName": "2.5"
     },
     "tv": {
       "notas": "Theo em 3D na TV, senhor: personagem, logo e banner novos.",
