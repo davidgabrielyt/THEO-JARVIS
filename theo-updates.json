@@ -1,11 +1,11 @@
 {
   "apps": {
     "celular": {
-      "notas": "Atualização automática: a partir de agora o Theo avisa sozinho quando houver versão nova, senhor.",
-      "sha256": "bc5752e5bc7ca71f5f9da89e20132815cf1e40d129a37a7728de0d12a594e803",
-      "url": "https://theo-atualizacoes.vercel.app/theo-1.8.apk",
-      "versionCode": 9,
-      "versionName": "1.8"
+      "notas": "Personagem flutuante que lê a tela, senhor: olhos varrendo, destaque no item, balãozinho e resumo falado. Inclui topo, lembretes, rotinas e despertadores.",
+      "sha256": "a0379b53f6359649bea6243dab69d9b0c0190b5721cb0715f6397e7cca22e675",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.0.apk",
+      "versionCode": 12,
+      "versionName": "2.0"
     },
     "tv": {
       "notas": "Atualização automática na TV: o Theo avisa na tela quando houver versão nova, senhor.",
