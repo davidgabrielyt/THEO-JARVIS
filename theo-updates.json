@@ -1,18 +1,18 @@
 {
   "apps": {
     "celular": {
-      "notas": "Senhor, agora eu reconheço sua voz e seu rosto: cadastre na central Acesso total. Comando sensível de outra voz pede confirmação de rosto/PIN. Tudo fica só no seu aparelho.",
-      "sha256": "5f3f40a9cad9a7dc30f9a3037a1999d677552630d6d9504c9a8847334a3881f7",
-      "url": "https://theo-atualizacoes.vercel.app/theo-2.5.apk",
-      "versionCode": 17,
-      "versionName": "2.5"
+      "versionCode": 18,
+      "versionName": "2.6",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.6.apk",
+      "sha256": "89c70ac7a0d71331ffd0781f758c669037ad819c8a8cc2d06fcdd887710cbdc1",
+      "notas": "Senhor, gestos da mão, memória que cresce, agenda, abrir sites, lanterna e meu tamanho editável. Diga: lembra que..., o que tenho hoje?, abre os gestos."
     },
     "tv": {
-      "notas": "Theo em 3D na TV, senhor: personagem, logo e banner novos.",
-      "sha256": "487f8d6de11fc63f9269db8673f2e30e40270de2ff8cc21e866247428c4e4727",
-      "url": "https://theo-atualizacoes.vercel.app/theo-tv-1.0.4.apk",
       "versionCode": 5,
-      "versionName": "1.0.4"
+      "versionName": "1.0.4",
+      "url": "https://theo-atualizacoes.vercel.app/theo-tv-1.0.4.apk",
+      "sha256": "487f8d6de11fc63f9269db8673f2e30e40270de2ff8cc21e866247428c4e4727",
+      "notas": "Theo em 3D na TV, senhor: personagem, logo e banner novos."
     }
   }
 }
