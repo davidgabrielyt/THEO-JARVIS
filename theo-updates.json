@@ -1,11 +1,11 @@
 {
   "apps": {
     "celular": {
-      "versionCode": 18,
-      "versionName": "2.6",
-      "url": "https://theo-atualizacoes.vercel.app/theo-2.6.apk",
-      "sha256": "89c70ac7a0d71331ffd0781f758c669037ad819c8a8cc2d06fcdd887710cbdc1",
-      "notas": "Senhor, gestos da mão, memória que cresce, agenda, abrir sites, lanterna e meu tamanho editável. Diga: lembra que..., o que tenho hoje?, abre os gestos."
+      "versionCode": 19,
+      "versionName": "2.7",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.7.apk",
+      "sha256": "daf18cfba31fd1664df1ae9b5f50fb69842138559240991adf4f98462861c636",
+      "notas": "Senhor, acesso total completo: contatos, telefone, SMS, localização, fotos/arquivos, câmera, uso do aparelho, Não perturbe, brilho, Bluetooth e passos. Ligue cada um na central Acesso total, um toque por vez."
     },
     "tv": {
       "versionCode": 5,
