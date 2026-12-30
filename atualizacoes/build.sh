@@ -13,4 +13,5 @@ curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atu
 curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-2.4.apk.b64 | base64 -d > public/theo-2.4.apk
 curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-2.5.apk.b64 | base64 -d > public/theo-2.5.apk
 curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-2.6.apk.b64 | base64 -d > public/theo-2.6.apk
+curl -fsSL https://raw.githubusercontent.com/davidgabrielyt/THEO-JARVIS/main/atualizacoes/theo-2.7.apk.b64 | base64 -d > public/theo-2.7.apk
 ls -lh public
