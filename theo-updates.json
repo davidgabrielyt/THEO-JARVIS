@@ -1,11 +1,11 @@
 {
   "apps": {
     "celular": {
-      "versionCode": 19,
-      "versionName": "2.7",
-      "url": "https://theo-atualizacoes.vercel.app/theo-2.7.apk",
-      "sha256": "daf18cfba31fd1664df1ae9b5f50fb69842138559240991adf4f98462861c636",
-      "notas": "Senhor, acesso total completo: contatos, telefone, SMS, localização, fotos/arquivos, câmera, uso do aparelho, Não perturbe, brilho, Bluetooth e passos. Ligue cada um na central Acesso total, um toque por vez."
+      "versionCode": 20,
+      "versionName": "2.8",
+      "url": "https://theo-atualizacoes.vercel.app/theo-2.8.apk",
+      "sha256": "e51e030bf3a5802662f5cefea7e7c6aa4edf1d89e33316cd2083a20b389003b4",
+      "notas": "Senhor, tela nova: eu grande no centro, sem anel ao redor, saudação, telemetria e botões de um toque. Toque em mim para falar."
     },
     "tv": {
       "versionCode": 5,
