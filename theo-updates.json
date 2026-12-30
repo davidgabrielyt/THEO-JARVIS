@@ -1,11 +1,11 @@
 {
   "apps": {
     "celular": {
-      "versionCode": 22,
-      "versionName": "3.0",
-      "url": "https://theo-atualizacoes.vercel.app/theo-3.0.apk",
-      "sha256": "b4ad7b4aff12ef1acaa591482e1e341066a4deb79eeadb23eb8f5dc727e5c67c",
-      "notas": "Senhor, agora aviso das notificações durante o uso e trago o Protocolo Defesa: cibersegurança ética, trilha de 14 dias e checagem de proteção."
+      "versionCode": 23,
+      "versionName": "3.1",
+      "url": "https://theo-atualizacoes.vercel.app/theo-3.1.apk",
+      "sha256": "2dbca8943ed39714d981e1a6401d1dce73fbb0908b932d190efc960572b39285",
+      "notas": "Senhor, corrigi minha escuta: agora respondo ao Ei, Theo e religo sozinho se a escuta cair. Teste na central, em Escuta Ei, Theo."
     },
     "tv": {
       "versionCode": 5,
